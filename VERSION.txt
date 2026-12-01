@@ -1,1 +1,1 @@
-ecte477_cr_final FINAL v8 (2026-11-19): aligns to the REQUESTED colour, ignores navy wall/MDF/floor (white-paper check), reverses when cut off
+ecte477_cr_final FINAL v8gui_final2 (2026-11-26): v8 code with the retrained custom CNN (models/object_cnn.onnx) and the Mission Control GUI (ros2 run ecte477_cr_final mission_gui). Localise with 2D Pose Estimate in RViz2.
